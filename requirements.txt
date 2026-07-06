@@ -1,0 +1,8 @@
+langgraph>=0.2.0
+langchain>=0.3.0
+langchain-groq>=0.2.0
+python-dotenv>=1.0.1
+pydantic>=2.7
+typing_extensions
+fastapi
+uvicorn
